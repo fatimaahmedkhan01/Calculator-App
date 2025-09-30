@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="display: flex; flex-direction: column; align-items: center;">
+
+
+    <h1 style="font-style: italic; text-decoration: underline;">My Calculator</h1>
+
+
+
+   <div class="main">
+
+
+
+    <div class="search">
+        <input id="search" disabled style=" color: white; font-size: 25px; height: 100%; width: 100%; background-color: rgb(122, 122, 122); outline: none; border: none; " type="text">
+    </div>
+
+    <br>
+
+    <div class="second">
+
+        <table style="width: 100%; text-align: center ; height:85%;  ">
+
+            <tr>
+                <td onclick="char('%')" style=" width: 100px;border: 3px solid rgb(255, 109, 134);">%</td>
+                <td onclick="deleteChar()" style=" width: 100px;border: 3px solid rgb(255, 109, 134);">CE</td>
+                <td onclick="clearAll()" style=" width: 100px;border: 3px solid rgb(255, 109, 134);">C</td>
+                <td onclick="deleteChar()" style=" width: 100px;border: 3px solid rgb(255, 109, 134);">X</td>
+            </tr>
+
+            <tr>
+                <td onclick="char('00')" style=" background-color: rgb(197, 197, 197); width: 100px; border: 3px solid rgb(122, 122, 122)">00</td>
+                <td onclick="square()" style=" background-color: rgb(197, 197, 197); width: 100px; border: 3px solid rgb(122, 122, 122)">X <sup>2</sup> </td>
+                <td onclick="char('.')" style=" background-color: rgb(197, 197, 197); width: 100px; border: 3px solid rgb(122, 122, 122)">.</td>
+                <td onclick="char('/')" style=" width: 100px; border: 3px solid rgb(255, 109, 134)">÷</td>
+            </tr>
+
+
+            <tr>
+                <td onclick="char('7')" style=" background-color:rgb( 197, 197,197); width: 100px; border: 3px solid rgb(122, 122, 122);">7</td>
+                <td onclick="char('8')" style=" background-color:rgb( 197, 197,197); width: 100px; border: 3px solid rgb(122, 122, 122);">8</td>
+                <td onclick="char('9')" style=" background-color:rgb( 197, 197,197); width: 100px; border: 3px solid rgb(122, 122, 122);">9</td>
+                <td onclick="char('*')" style=" width: 100px; border: 3px solid rgb(255, 109, 134);">×</td>
+            </tr>
+
+            <tr>
+                <td onclick="char('4')" style=" background-color: rgb( 197, 197,197); width: 100px; border: 3px solid rgb(122, 122, 122)">4</td>
+                <td onclick="char('5')" style=" background-color: rgb( 197, 197,197); width: 100px; border: 3px solid rgb(122, 122, 122)">5</td>
+                <td onclick="char('6')" style=" background-color: rgb( 197, 197,197); width: 100px; border: 3px solid rgb(122, 122, 122)">6</td>
+                <td onclick="char('-')" style=" width: 100px; border: 3px solid rgb(255, 109, 134)">-</td>
+            </tr>
+
+            <tr>
+                <td onclick="char('1')" style=" background-color: rgb( 197, 197,197); width: 100px; border: 3px solid rgb(122, 122, 122)">1</td>
+                <td onclick="char('2')" style=" background-color: rgb( 197, 197,197); width: 100px; border: 3px solid rgb(122, 122, 122)">2</td>
+                <td onclick="char('3')" style=" background-color: rgb( 197, 197,197); width: 100px; border: 3px solid rgb(122, 122, 122)">3</td>
+                <td onclick="char('+')" style=" width: 100px; border: 3px solid rgb(255, 109, 134)">+</td>
+            </tr>
+
+            <tr>
+                <td colspan="2" onclick="char('0')" style=" background-color:lightblue; width: 100px; border: 3px solid rgb(0, 128, 255);">0</td>
+                <td colspan="2" onclick="equalTo()" style=" background-color: lightblue; width: 100px; border: 3px solid rgb(0, 128, 255);">=</td>
+            </tr>
+            
+
+        </table>
+
+    </div>
+
+       
+       
+    </div> 
+    <script src="app.js"></script>
+</body>
+</html>
